@@ -1,0 +1,38 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	// tabBar实现页面底部--跳转界面（看文档，这里只用到了list，之后需要用到还很多，比如说样式的Tips里面配置）
+	"tabBar": {
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/my/my",
+				"text": "我的界面"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#ffaa00",
+		"backgroundColor": "#F8F8F8",
+		// 仅支持 default/custom。custom 即取消默认的原生导航栏
+		"navigationStyle": "custom"
+	},
+	"uniIdRouter": {}
+}
